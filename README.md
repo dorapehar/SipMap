@@ -1,6 +1,6 @@
 # SipMap
 
-SipMap is an iOS coffee journal and café discovery app I built for a university project using SwiftUI, SwiftData, and MapKit. I wanted a simple, personal way to keep track of the cafés I visit—especially when traveling—by logging individual drinks and pastries, saving photos, and seeing every spot pinned on a map. Even though this started as just a university project, I hope to continue developing it until I'm completely satisfied with it. 
+SipMap is an iOS coffee journal and café discovery app I built for a university project using SwiftUI, SwiftData, and MapKit. I wanted a simple, personal way to keep track of the cafés I visit (especially when traveling) by logging individual drinks and pastries, saving photos, and seeing every spot pinned on a map. Even though this started as just a university project, I hope to continue developing it until I'm completely satisfied with it. 
 
 ## Features
 
